@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./../CSS/all.min.css" />
+    <link rel="stylesheet" href="./../CSS/product.css" />
+    <title>Product</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h2 class="header-title">Delicious Bites</h2>
+        <ul>
+          <li><a href="./../index.html">Home</a></li>
+          <li><a href="./Product.html">Product</a></li>
+          <li><a href="./About.html">About</a></li>
+          <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="product-main">
+        <h2>Our Products</h2>
+        <br />
+        <p>
+          Discover our selection of premium food and beverage products, crafted
+          with care using the finest ingredients.
+        </p>
+      </section>
+
+      <section class="nav-tabs">
+        <div class="tabs">
+          <ul>
+            <li class="active"><a data-filter="All">All</a></li>
+            <li><a data-filter="Beverages">Beverages</a></li>
+            <li><a data-filter="Bakery">Bakery</a></li>
+            <li><a data-filter="Pantry">Pantry</a></li>
+            <li><a data-filter="Dairy">Dairy</a></li>
+          </ul>
+        </div>
+        <div class="products-grid">
+          <div class="product-card" data-category="Beverages">
+            <div class="badge">Beverages</div>
+            <img
+              src="./../IMGS/Organic Coffee Blend.jpg"
+              alt="Organic Coffee Blend"
+            />
+            <h3>Organic Coffee Blend</h3>
+            <p>
+              A smooth, rich blend of organic coffee beans with notes of
+              chocolate and caramel.
+            </p>
+            <div class="button-container">
+              <p>$14.99</p>
+              <button class="view-details">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="Bakery">
+            <div class="badge">Bakery</div>
+            <img
+              src="./../IMGS/Artisan Sourdough Bread.png"
+              alt="Artisan Sourdough Bread"
+            />
+            <h3>Artisan Sourdough Bread</h3>
+            <p>Handcrafted sourdough bread made with traditional fermentation methods and organic flour.</p>
+            <div class="button-container">
+              <p>$8.49</p>
+              <button class="view-details">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="Pantry">
+            <div class="badge">Pantry</div>
+            <img
+              src="./../IMGS/Premium Honey Collection.jpg"
+              alt="Premium Honey Collection"
+            />
+            <h3>Premium Honey Collection</h3>
+            <p>
+Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.
+            </p>
+            <div class="button-container">
+              <p>$12.99</p>
+              <button class="view-details">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="Pantry">
+            <div class="badge">Pantry</div>
+            <img
+              src="./../IMGS/Gourmet Pasta Sauce.png"
+              alt="Gourmet Pasta Sauce"
+            />
+            <h3>Gourmet Pasta Sauce</h3>
+            <p>
+Slow-simmered tomato sauce made with heirloom tomatoes, fresh herbs, and extra virgin olive oil.
+            </p>
+            <div class="button-container">
+              <p>$9.99</p>
+              <button class="view-details">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="Beverages">
+            <div class="badge">Beverages</div>
+            <img
+              src="./../IMGS/Cold-Pressed Juice.png"
+              alt="Cold-Pressed Juice"
+            />
+            <h3>Cold-Pressed Juice</h3>
+            <p>
+                Refreshing juice blend made from organic fruits and vegetables, cold-pressed to preserve nutrients.
+            </p>
+            <div class="button-container">
+              <p>$7.99</p>
+              <button class="view-details">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card" data-category="Dairy">
+            <div class="badge">Dairy</div>
+            <img
+              src="./../IMGS/Artisan Cheese Selection.jpg"
+              alt="Artisan Cheese Selection"
+            />
+            <h3>Artisan Cheese Selection</h3>
+            <p>
+                A curated selection of handcrafted cheeses from small-batch producers around the world.
+            </p>
+            <div class="button-container">
+              <p>$24.99</p>
+              <button class="view-details">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+    <div class="footer-split">
+            <div class="footer-content">
+        <h3>Delicious Bites</h3>
+        <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
+    </div>
+    <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="./index.html">Home</a>
+        <a href="./Pages/Product.html">Product</a>
+        <a href="./Pages/About.html">About</a>
+        <a href="./Pages/Contact.html">Contact</a>
+    </div>
+    <div class="contact-info">
+        <h4>Contact Us</h4>
+        <p>123 Flavor Street</p>
+        <p>Taste City, TC 12345</p>
+        <p>Email: info@deliciousbites.com</p>
+        <p>Phone: (123) 456-7890</p>
+        <div class="social-media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+    </div>
+    <hr>
+    <p>&copy; 2025 Delicious Bites. All rights reserved.</p>
+</footer>
+<script>
+  const tabs = document.querySelectorAll(".tabs ul li a");
+  const cards = document.querySelectorAll(".product-card");
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      const filter = tab.getAttribute("data-filter");
+
+      tabs.forEach(t => t.parentElement.classList.remove("active"));
+      tab.parentElement.classList.add("active");
+
+      cards.forEach(card => {
+        if (filter === "All" || card.getAttribute("data-category") === filter) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    });
+  });
+</script>
+  </body>
+</html>
